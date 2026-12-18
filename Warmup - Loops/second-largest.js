@@ -37,7 +37,7 @@ function secondLargest(arr) {
     if (arr[i] > firstLargest) {
       secondLargest = firstLargest
       firstLargest = arr[i]
-    } else if (arr[i] > secondLargest) {
+    } else if (arr[i] > secondLargest && arr[i] !== firstLargest) {
       secondLargest = arr[i]
     }
   }
@@ -45,5 +45,5 @@ function secondLargest(arr) {
   return secondLargest
 }
 
-let arr = [4, 9, 0, 2, 8, 7, 1]
+let arr = [4, 9, 0, 2, 8, 7, 1, 9]
 console.log(secondLargest(arr))
